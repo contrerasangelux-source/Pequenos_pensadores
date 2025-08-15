@@ -1,0 +1,35 @@
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #ffeef2;
+}
+.welcome-screen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+}
+.avatar {
+    width: 200px;
+}
+.speech-bubble {
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 20px;
+    max-width: 300px;
+    font-size: 1.2em;
+}
+button {
+    padding: 10px 20px;
+    font-size: 1em;
+    border: none;
+    background-color: #ff9bb3;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #ff6f91;
+}
